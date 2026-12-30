@@ -4,9 +4,9 @@ A Claude Code skill that uses your website the way a first-time visitor would, a
 
 You built the site, so you already know where everything is. This gives you two people who don't: each has a reason for being there, limited patience, and a phone. You get back what confused them, which pictures looked off, and where they'd leave.
 
-![One entry from a report: a phone screenshot beside the simulated visitor's thought, what they expected and what they got](example.jpg)
+![One entry from a report: a screenshot beside the simulated visitor's thought, what they expected and what they got](example.jpg)
 
-*One entry from a walkthrough of my own portfolio. The visitor is simulated.*
+*One entry from a walkthrough of Rashi, a Claude Code add-on I'm testing. The visitor is simulated.*
 
 ## What you get
 
